@@ -1,0 +1,8 @@
+xformers
+torchvision
+fashion-clip
+diffusers
+tqdm
+transformers
+numpy<2
+pandas

@@ -1,0 +1,7 @@
+*.pt
+*.json
+__pycache__/
+wandb
+.flake8
+.env
+model/
